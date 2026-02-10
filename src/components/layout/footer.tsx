@@ -91,23 +91,19 @@ export function Footer() {
           >
             <h4 className="font-semibold mb-4 text-foreground">Connect</h4>
             <div className="flex gap-4">
-              {Object.entries(SOCIAL_LINKS).map(([key, url]) => {
+              {Object.entries(SOCIAL_LINKS).map(([key]) => {
                 const Icon = socialIcons[key as keyof typeof socialIcons];
                 return (
-                  <Link
+                  <div
                     key={key}
-                    href={url}
-                    target="_blank"
-                    rel="noopener noreferrer"
                     className={cn(
                       "w-10 h-10 rounded-lg flex items-center justify-center",
-                      "glass transition-all duration-300",
-                      "hover:scale-110 hover:bg-primary/20"
+                      "glass"
                     )}
                     aria-label={key}
                   >
                     <Icon className="w-5 h-5" />
-                  </Link>
+                  </div>
                 );
               })}
             </div>
