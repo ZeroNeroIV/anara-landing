@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <!-- Colors -->
+  <!-- Teal: #1B6B6D -->
+  <!-- Yellow: #FFE234 -->
+  <!-- Olive: #9B9825 -->
+  
+  <!-- Yellow lightbulb shape (teardrop pointing down) -->
+  <path d="M200 65
+           C240 65 270 95 270 135
+           C270 165 255 190 235 210
+           L225 225
+           L175 225
+           L165 210
+           C145 190 130 165 130 135
+           C130 95 160 65 200 65Z" 
+        fill="#FFE234"/>
+  
+  <!-- Head arc - wraps around top of yellow bulb -->
+  <path d="M130 185
+           C90 160 85 100 100 70
+           C120 35 160 25 200 25
+           C240 25 280 35 300 70
+           C315 100 310 160 270 185"
+        fill="none" 
+        stroke="#1B6B6D" 
+        stroke-width="14" 
+        stroke-linecap="round"/>
+  
+  <!-- Left arm -->
+  <path d="M80 220
+           Q110 200 140 215"
+        fill="none" 
+        stroke="#1B6B6D" 
+        stroke-width="12" 
+        stroke-linecap="round"/>
+  <!-- Left arm ball -->
+  <circle cx="80" cy="220" r="10" fill="#1B6B6D"/>
+  
+  <!-- Right arm -->
+  <path d="M260 215
+           Q290 200 320 220"
+        fill="none" 
+        stroke="#1B6B6D" 
+        stroke-width="12" 
+        stroke-linecap="round"/>
+  <!-- Right arm ball -->
+  <circle cx="320" cy="220" r="10" fill="#1B6B6D"/>
+  
+  <!-- Elliptical ring around the body -->
+  <ellipse cx="200" cy="218" rx="130" ry="30" 
+           fill="none" 
+           stroke="#1B6B6D" 
+           stroke-width="10"/>
+  
+  <!-- Mountains (3 peaks) -->
+  <!-- Left peak -->
+  <path d="M145 210 L160 190 L175 210"
+        fill="none" 
+        stroke="#1B6B6D" 
+        stroke-width="6" 
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+  <!-- Middle peak (taller) -->
+  <path d="M165 210 L200 170 L235 210"
+        fill="none" 
+        stroke="#1B6B6D" 
+        stroke-width="6" 
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+  <!-- Right peak -->
+  <path d="M225 210 L240 190 L255 210"
+        fill="none" 
+        stroke="#1B6B6D" 
+        stroke-width="6" 
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+  
+  <!-- Coil 1 (top) - C shape open on right -->
+  <path d="M245 240
+           C270 255 270 280 245 295
+           C220 310 180 310 155 295
+           C130 280 130 255 155 240"
+        fill="none" 
+        stroke="#1B6B6D" 
+        stroke-width="12" 
+        stroke-linecap="round"/>
+  
+  <!-- Coil 2 (middle) - C shape open on right -->
+  <path d="M235 295
+           C258 308 258 328 235 340
+           C212 352 188 352 165 340
+           C142 328 142 308 165 295"
+        fill="none" 
+        stroke="#1B6B6D" 
+        stroke-width="12" 
+        stroke-linecap="round"/>
+  
+  <!-- Coil 3 (bottom) - C shape open on right -->
+  <path d="M225 340
+           C245 350 245 368 225 378
+           C205 388 195 388 175 378
+           C155 368 155 350 175 340"
+        fill="none" 
+        stroke="#1B6B6D" 
+        stroke-width="12" 
+        stroke-linecap="round"/>
+  
+  <!-- Base connector -->
+  <rect x="180" y="380" width="40" height="18" rx="4" fill="#1B6B6D"/>
+  
+  <!-- Two prongs -->
+  <rect x="188" y="398" width="10" height="22" rx="3" fill="#1B6B6D"/>
+  <rect x="202" y="398" width="10" height="22" rx="3" fill="#1B6B6D"/>
+  
+  <!-- ANARA text -->
+  <text x="200" y="462" 
+        font-family="Arial Black, Arial, sans-serif" 
+        font-size="52" 
+        font-weight="900" 
+        fill="#1B6B6D" 
+        text-anchor="middle">ANARA</text>
+  
+  <!-- PURE THOUGHTS text -->
+  <text x="200" y="490" 
+        font-family="Arial, sans-serif" 
+        font-size="22" 
+        font-weight="700" 
+        fill="#9B9825" 
+        text-anchor="middle" 
+        letter-spacing="5">PURE THOUGHTS</text>
+</svg>
