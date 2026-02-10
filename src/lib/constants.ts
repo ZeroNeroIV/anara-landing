@@ -3,7 +3,7 @@
 // ============================================
 
 // UPDATE THIS LINE WITH YOUR LOGO PATH
-export const LOGO_URI = "/logo.svg";
+export const LOGO_URI = "/Anara.png";
 
 // Site configuration
 export const SITE_CONFIG = {
