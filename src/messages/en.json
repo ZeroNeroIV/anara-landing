@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "title": "ANARA - Your AI Study Companion",
+    "description": "An AI-powered whiteboard designed for Arabic-speaking students"
+  },
+  "nav": {
+    "features": "Features",
+    "pricing": "Pricing"
+  },
+  "hero": {
+    "title": "ANARA",
+    "subtitle": "Your AI Study Companion",
+    "description": "An interactive AI-powered whiteboard designed specifically for Arabic-speaking students. Learn, collaborate, and create on an infinite canvas."
+  },
+  "features": {
+    "title": "Powerful Features for Smart Learning",
+    "subtitle": "Discover how ANARA can transform your study experience",
+    "whiteboard": {
+      "title": "AI Whiteboard Agent",
+      "description": "Watch the AI draw flowcharts, diagrams, and mathematical steps directly on the board. Ask it to 'visualize photosynthesis' and watch it sketch a labeled diagram in Arabic."
+    },
+    "ocr": {
+      "title": "Arabic Handwriting Recognition",
+      "description": "Convert your handwritten notes into editable digital text. Advanced OCR technology understands complex Arabic handwriting and structural diagrams with high accuracy."
+    },
+    "multiplayer": {
+      "title": "Multiplayer Collaboration",
+      "description": "Study with friends in a shared workspace with live cursors. The AI acts as a tutor, correcting mistakes and guiding discussions in real-time."
+    }
+  },
+  "pricing": {
+    "title": "Subscription Plans",
+    "comingSoon": "Coming Soon",
+    "stayTuned": "We're preparing subscription plans suitable for students and educational institutions. Stay tuned for the announcement!"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "tagline": "Illuminating your path to knowledge"
+  },
+  "language": {
+    "toggle": "العربية"
+  }
+}
